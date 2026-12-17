@@ -1,20 +1,32 @@
-from book import Book
-from ebook import EBook
-from member import Member
+class Playlist:
+    def __init__(self, name):
+        self.name = name
+        self._songs = []
 
-fluent = Book("Fluent Python", "Luciano Ramalho", 2)
-print(fluent.describe())
-fluent.borrow()
-print(fluent.describe())
+    def add(self, song):
+        self._songs.append(song)
 
-asha = Member("Asha", 2)
-print(asha.name, "can borrow", asha.max_books, "books")
+    def __len__(self):
+        return len(self._songs)
 
-boring = Book.from_line("Automate the Boring Stuff;Al Sweigart;1")
-print(boring.describe())
+    def __getitem__(self, index):
+        return self._songs[index]
 
-tricks = EBook("Python Tricks", "Dan Bader", 5)
-tricks.borrow()
-tricks.borrow()
-print(tricks.describe())
-print(isinstance(tricks, Book))
+    def __contains__(self, song):
+        return song in self._songs
+
+    def __iter__(self):
+        return iter(self._songs)
+
+    def __repr__(self):
+        return f"Playlist({self.name!r}, {len(self._songs)} songs)"
+
+p = Playlist("Chill")
+for song in ["Kesariya", "Ilahi", "Kun Faya Kun"]:
+    p.add(song)
+print(p)
+print(len(p), p[0], p[-1])
+print(p[1:])
+print("Ilahi" in p, "Believer" in p)
+for song in p:
+    print("-", song)
