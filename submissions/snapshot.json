@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:02:58Z",
+  "generated_at": "2026-12-17T09:18:03Z",
   "installation_id": "aca8b465-08a8-48bc-a516-0a52d7894e53",
   "integrity_flags": [],
-  "log_head_hash": "aec8c683c8f9d0f7c29e2b8d858a9e1573fa757090efa678a54353a73fd5857e",
-  "log_head_seq": 75,
-  "previous_commit": "aa31f75f08910a58dfa95f171cb141525c58b7a4",
-  "previous_snapshot_hash": "dd9f5e168e79001779cef2b2c0bf60dd78e2af2683da5784db9aa7fd81e48698",
+  "log_head_hash": "124652f65d8e8c9356e902ea7376746e5261b9ce3317c091754d53cb62a9f96d",
+  "log_head_seq": 84,
+  "previous_commit": "ba79e2590c4de5fcc053c283bf032d7be0aecc0e",
+  "previous_snapshot_hash": "153059301d3779ca75e0687c34866cdfbe37871c13315a25953b97434171cfc4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "d40c502e-67e8-4969-9b5b-4c978b22a62c",
+  "snapshot_id": "60aee7a4-6ade-4fb0-9fc3-c747079c59dd",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -543,7 +543,10 @@
         ],
         "activities_passed": 4,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m4-polymorphism-abstraction"
       },
       {
