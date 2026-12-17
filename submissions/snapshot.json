@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:22:36Z",
+  "generated_at": "2026-12-17T08:23:17Z",
   "installation_id": "aca8b465-08a8-48bc-a516-0a52d7894e53",
   "integrity_flags": [],
-  "log_head_hash": "1c097ffd3571b534a785b156c0b69e4a3a4055c6e95607b03d26b7884f9cfee1",
-  "log_head_seq": 29,
-  "previous_commit": "0ffc9a5f3032999d78f4df6f8d4244ecd91a0420",
-  "previous_snapshot_hash": "7b7a2b5355130c8910f192b2b9cf0ed0b73fae50a2ab1ffcb80606e29d84010d",
+  "log_head_hash": "5e994d609dc7323c6177bf6b320238761b08a9e8d6c5e0a82ff86e4210f231b6",
+  "log_head_seq": 30,
+  "previous_commit": "c594f2dc56b1976d1eca55a8000ab70f24133e8b",
+  "previous_snapshot_hash": "ca377519aad8bf8eb02275e1d82b5f9de883fa772904942889321df9a3d7dee4",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "a3bc5106-79e8-4232-9a1d-b62080a2b3ba",
+  "snapshot_id": "b45f8aa0-f713-4896-bc57-895ae125d594",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -243,9 +243,12 @@
           },
           {
             "activity_id": "m2-predict-readonly",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-safe-account",
@@ -272,7 +275,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 14,
         "best_assessment": null,
         "module_id": "m2-encapsulation"
@@ -682,7 +685,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 124
+    "xp_total": 131
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
